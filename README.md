@@ -132,6 +132,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Blood Coding-Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official agent instructions and checked examples for writing, testing, and shipping Blood code.
 - [blood-esp](https://github.com/nskier/blood-esp) - Bare-metal ESP32-C6 (RV32IMAC) toolchain, peripheral access crate, HAL, Wi-Fi/TCP stack, and hardware benchmarks for stock Blood without ESP-IDF or FreeRTOS.
 - [blood-preflight](https://github.com/lestercrafton/blood-preflight) - Cross-version Blood (`0.0.21` to `0.0.25`) compatibility checker, normalized JSON diagnostic adapter, `package.blood` capability auditor, and cross-language parse-error fix-hint engine (pre-alpha, tested on Blood `0.0.21`).
+- [blood-web](https://github.com/vibesdotdev/blood-web) - Blood's own compiler as WebAssembly in an npm package that checks Blood code and runs its tests in a web page, without a server.
 - [Bloodpack](https://github.com/ananjaemin/bloodpack) - Standalone React Native bundler written in pure Blood.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
 
@@ -210,6 +211,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Editor Support](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Official index of Blood syntax grammars and editor integrations for TextMate-compatible editors, Zed, Neovim, and Tree-sitter.
 - [ij-blood](https://github.com/jonnyzzz/ij-blood) - Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.
 - [Lancet](https://github.com/blazee5/lancet) - Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).
+- [monaco-blood](https://github.com/aewing/monaco-blood) - npm package that adds Blood syntax highlighting, comment toggling, bracket matching and indentation to the Monaco editor.
 - [Tree-sitter Grammar Mirror](https://github.com/anomalyco/tree-sitter-blood) - Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar.
 
 - [vein.code](https://github.com/californiaAlmonds/vein-code) - Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent).
@@ -263,6 +265,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Blood By Example](https://bloodbyexample.com/) - Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
 - [Bloodify](https://github.com/caionunespn/bloodify) - Music app written in Blood with Blood Native, next to the same app in React Native and measurements of both on one Android phone.
+- [Bloodletter](https://github.com/aewing/bloodletter) - Free course for learning Blood on a website or in a Linux app, with short lessons and exercises that Blood's own compiler checks (early version).
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
 - [Bloodopolis](https://github.com/SuarezPM/bloodopolis) - Port of the Micropolis city simulation to Blood and WebAssembly that runs 1,000 cities at once in a browser tab.
 - [bloodquake](https://github.com/ilyasakin/bloodquake) - Quake 1 BSP29 and MDL software renderer and engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
